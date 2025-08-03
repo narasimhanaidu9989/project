@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "The laptop won't turn on. What should I do?",
+    "input": "",
+    "output": "Make sure the power adapter is properly plugged in and connected to the laptop. Check if the charging light turns on. Try a different wall outlet or charger. If the laptop still doesn’t respond, hold the power button for 10–15 seconds to force a restart. If none of this works, the battery or motherboard might be faulty."
+  },
+  {
+    "instruction": "The laptop is overheating. How can I fix it?",
+    "input": "",
+    "output": "Ensure your laptop is on a flat, hard surface with proper ventilation. Clean the air vents with compressed air to remove dust. Avoid blocking airflow. You can also reduce CPU load by closing unnecessary programs. Consider using a cooling pad."
+  },
+  {
+    "instruction": "My keyboard isn't working properly.",
+    "input": "",
+    "output": "First, restart the laptop. If that doesn’t help, try connecting an external USB keyboard to check if the issue is hardware-related. Check for driver issues in Device Manager (on Windows) or System Settings (on Mac). If only some keys don’t work, debris under the keys might be the problem."
+  },
+  {
+    "instruction": "How do I fix a slow laptop?",
+    "input": "",
+    "output": "Uninstall unused programs, disable startup apps, and check for malware using antivirus software. Clear temporary files. On Windows, consider running Disk Cleanup or upgrading to an SSD. On Mac, free up disk space and restart your system."
+  },
+  {
+    "instruction": "The Wi-Fi keeps disconnecting on my laptop.",
+    "input": "",
+    "output": "Try restarting your router and laptop. Update your Wi-Fi drivers from Device Manager (Windows) or Software Update (Mac). Disable power-saving options for the network adapter. If the issue persists, try using a USB Wi-Fi adapter or check for firmware updates."
+  },
+  {
+    "instruction": "My laptop screen is flickering. How do I fix it?",
+    "input": "",
+    "output": "Update your graphics drivers. If you're on Windows, try turning off 'Windows Desktop Manager' or changing the refresh rate. On Mac, check if the issue happens in Safe Mode. Also, test with an external monitor to see if it's a hardware issue."
+  },
+  {
+    "instruction": "What should I do if my laptop freezes?",
+    "input": "",
+    "output": "Try pressing Ctrl + Alt + Delete (Windows) or Command + Option + Escape (Mac) to open Task Manager/Force Quit. Close the unresponsive program. If the system doesn't respond at all, perform a hard restart by holding the power button for 10 seconds."
+  },
+  {
+    "instruction": "My touchpad is not working.",
+    "input": "",
+    "output": "Make sure the touchpad is not disabled via a function key (like Fn + F7). Check touchpad settings in Control Panel (Windows) or System Preferences (Mac). Update or reinstall the touchpad drivers. If it still doesn’t work, try an external mouse."
+  }
+]
